@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write   # 允许 peaceiris 推送 gh-pages 分支
+  pages: write
 
 jobs:
   test:
