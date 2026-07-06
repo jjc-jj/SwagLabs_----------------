@@ -1,0 +1,42 @@
+# ================================================================
+# Swag Labs 自动化测试 — .gitignore
+# ================================================================
+
+# ── Python 环境与缓存 ──
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# ── Pytest 缓存 ──
+.pytest_cache/
+
+# ── 测试动态产物（报告 / 截图 / 日志）──
+automation/reports/
+automation/logs/
+*.log
+
+# ── Allure 报告 ──
+allure-report/
+allure-results/
+
+# ── Apifox 接口测试工具链（学习模块，不上传）──
+api-tests/
+
+# ── IDE 配置 ──
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── 系统垃圾文件 ──
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── 临时文件 ──
+*.tmp
+*.temp
