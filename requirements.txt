@@ -29,3 +29,6 @@ Django>=6.0.0
 
 # ── Driver 自动管理（CI 环境推荐） ──
 webdriver-manager>=4.1.0
+
+# pytest timeout plugin (fix CI unrecognized --timeout)
+pytest-timeout>=2.2.0
