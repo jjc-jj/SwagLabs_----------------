@@ -121,9 +121,9 @@ jobs:
             automation/reports/pytest.log
           retention-days: 30
 
-      # ── 9. 发布 Allure 到 GitHub Pages ──
+      # ── 9. 发布 Allure 到 GitHub Pages（仅在 main/master 分支运行，避免 fork PR 推送权限问题） ──
       - name: 🚀 部署 Allure 到 Pages
-        if: always()
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
